@@ -6,4 +6,12 @@ class Spark {
     public void payment(){
         System.out.println("m1");
     }
+
+   public void notifyuser(){
+    System.out.println("notified");
+   }
+
+   public void serviceToUser(){
+    System.out.println("Pay bill");
+   }
 }
