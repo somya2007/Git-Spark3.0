@@ -14,4 +14,8 @@ class Spark {
    public void serviceToUser(){
     System.out.println("Pay bill");
    }
+
+   git void auth(){
+    System.err.println("auth");
+   }
 }
